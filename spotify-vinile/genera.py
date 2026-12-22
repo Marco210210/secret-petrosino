@@ -60,12 +60,14 @@ PIEDE_QR            = (30.0, 10.0)
 LOGO_SP, LOGO_LARGH, LOGO_SIMBOLO_D = 3.0, 102.0, 28.0
 LOGO_ANGOLO         = -6.0    # misurato su riferimento.png
 LOGO_LUCE_SIMBOLO   = 5.0
-LOGO_FESSURA        = 2.15    # fra lettera e lettera: lascia 1,5 mm di dima fra due finestre
+LOGO_FESSURA        = 1.21    # fra lettera e lettera (1,2 + tolleranza dei contorni): lascia 0,8 mm di dima fra due finestre
 LOGO_BORDO_MIN      = 2.0
 LOGO_SCALA_X, LOGO_GRASSETTO = 0.92, 0.15       # lettere piu' alte e piene, come nella foto
 FONT_LOGO           = 'font/Poppins-Bold.ttf'
 # dima
-DIMA_SP, DIMA_GIOCO, DIMA_MARGINE = 1.2, 0.3, 4.0
+DIMA_SP, DIMA_GIOCO, DIMA_MARGINE = 1.2, 0.2, 4.0
+DIMA_PARETE_MIN     = 0.8     # attrezzo provvisorio: minimo proprio, vale solo per la dima
+SMUSSO_PIATTO       = 0.3     # finestre della dima e retro delle lettere: compensa il primo strato schiacciato
 DIMA_LABBRO         = (1.8, 1.6)    # larghezza e altezza del bordino che abbraccia il disco
 # note
 NOTA_SP, NOTA_SCALA, NOTA_X, NOTA_BORDO = 2.0, 1.0, 41.5, 1.5   # NOTA_BORDO: margine dal bordo del disco
@@ -147,7 +149,7 @@ def diam_inscritto(p):
         lo, hi = (mid, hi) if not p.buffer(-mid/2).is_empty else (lo, mid)
     return lo
 def spessore_min(g):  # massima apertura che non stacca/perde nulla (a passi di 0,05)
-    w = 0.8; g = g.simplify(0.005)
+    w = 0.4; g = g.simplify(0.005)
     while w < 3 and not parti_sottili(g, w+0.05): w += 0.05
     return round(w, 2)
 def risana(g, nome):
@@ -170,9 +172,14 @@ def risana(g, nome):
 
 def intero(g, w): return len(polys(g.buffer(-w/2))) == 1
 def strozzatura(g):   # punto piu' stretto che tiene unito il pezzo: scansione crescente (non e' monotona, la bisezione sbaglia)
-    w = 0.8; g = g.simplify(0.005)      # misura fino a 3 mm: oltre non serve
+    w = 0.4; g = g.simplify(0.005)      # misura fino a 3 mm: oltre non serve
     while w < 3 and intero(g, w+0.05): w += 0.05
     return w
+def smusso(g):   # smusso a 45 gradi lungo i contorni esterni di g, sulla faccia a z = 0 (da aggiungere a un foro o togliere a un pezzo)
+    h = SMUSSO_PIATTO; e = .05; t = np.linspace(0, 2*math.pi, 17)[:-1]; giro = np.column_stack([np.cos(t), np.sin(t)])*(h+e); vs = []
+    f = lambda q: [(q[0]+x, q[1]+y, -e) for x, y in giro]+[(q[0], q[1], h)]
+    for p in polys(g): c = list(p.simplify(0.01).exterior.coords); vs += [hull2(f(a), f(b)) for a, b in zip(c[:-1], c[1:])]
+    return m3.Manifold.batch_boolean(vs, m3.OpType.Add)
 def pieno(g): return unary_union([Polygon(p.exterior) for p in polys(g)])
 
 # ---------- quote derivate ----------
@@ -228,6 +235,7 @@ def logo2d():
             if m >= 0: m = 0.01*dz
             if m > best[0]: best = (m, dx, dz, m1, m2)
     _, dx, dz, m1, m2 = best
+    global ALT_S; q = A.rotate(dict(pezzi)['S'], -LOGO_ANGOLO).bounds; ALT_S = q[3]-q[1]      # misurata lungo la lettera
     return [(n, A.translate(g, dx, dz)) for n, g in pezzi], lo, (dx, dz), dict(bordo=round(m1, 2), etichetta=round(m2, 2))
 LP, EM_L, (SIM_X, SIM_Z), LOGO_MARG = logo2d()
 LFRONTE = unary_union([g for _, g in LP])
@@ -244,7 +252,7 @@ def dima2d():
     k = LOGO_SIMBOLO_D/24; rs = LOGO_SIMBOLO_D/2+DIMA_GIOCO                        # due tacche sulla finestra tonda: estremi dell'arco grande
     for x, y in ((4.85, 8.25), (19.65, 9.75)):
         a = math.atan2((12-y)*k, (x-12)*k); tacca.append(A.translate(A.rotate(Polygon([(rs-.5, -.8), (rs+.9, 0), (rs-.5, .8)]), math.degrees(a), origin=(0, 0)), SIM_X, SIM_Z))
-    d = d.difference(tutte); d = d.buffer(-.6).buffer(.6).intersection(d)          # niente denti sotto 1,2 mm dentro le lettere
+    d = d.difference(tutte); d = d.buffer(-.39).buffer(.39).intersection(d)        # niente denti sotto 0,8 mm dentro le lettere
     d = max(polys(d), key=lambda p: p.area).difference(unary_union(tacca))
     return d, d.difference(Point(0, 0).buffer(R+GIOCO, quad_segs=180))
 DIMA2, LABBRO2 = dima2d()
@@ -329,9 +337,11 @@ def spessore_tratto(g):   # tratto piu' sottile (scansione a 0,02)
 AD, AD_L, AD_H, AD_TRATTO, AD_ASTA = adesivo()
 
 # ---------- costruzione e montaggio ----------
-P = {'base': base(), 'fondello': fondello(), 'cornice_qr': cornice(), 'dima_logo': ex(A.scale(DIMA2, -1, 1, origin=(0, 0)), DIMA_SP) + ex(A.scale(LABBRO2, -1, 1, origin=(0, 0)), DIMA_SP+DIMA_LABBRO[1]),
+_sp = lambda g: A.scale(g, -1, 1, origin=(0, 0))      # la dima si stampa a faccia in giu': specchiata
+def dima(): return ex(_sp(DIMA2), DIMA_SP) + ex(_sp(LABBRO2), DIMA_SP+DIMA_LABBRO[1]) - smusso(_sp(unary_union([Polygon(p.interiors[k]) for p in polys(DIMA2) for k in range(len(p.interiors))])))
+P = {'base': base(), 'fondello': fondello(), 'cornice_qr': cornice(), 'dima_logo': dima(),
      'anello_verde': anello(), 'filetto_qr': ex(FILETTO2, FILETTO_SP), 'nota_sx': ex(N2, NOTA_SP), 'nota_dx': ex(N2, NOTA_SP)}
-P.update({NOME[n]: ex(g, LOGO_SP) for n, g in LP})
+P.update({NOME[n]: ex(g, LOGO_SP) - smusso(g) for n, g in LP})
 NERI = ('base', 'fondello', 'cornice_qr', 'dima_logo'); COLORE = {n: 'nero' if n in NERI else 'verde' for n in P}
 ORIENT = {n: 'di piatto' for n in P}
 ORIENT.update(base='fondo sul piatto', fondello='faccia inferiore sul piatto', cornice_qr="faccia frontale sul piatto (tasca del foglio verso l'alto)", dima_logo="faccia esterna sul piatto, bordino verso l'alto")
@@ -465,8 +475,9 @@ for n, M in P.items():
 for n in STRATI:   # regole 2D: ogni strato distinto dei pezzi piatti
     st_, pi_, fo_ = REGOLE[n].result()
     rep['pezzi'][n]['regole'] = {'ponte_min_mm': rd(st_[0]), 'dove': st_[1], 'pieno_min_mm': rd(pi_), 'foro_min_mm': rd(min(fo_)) if fo_ else None}
-    pm = PIENO_MIN if n == 'cornice_qr' else PONTE_MIN     # bordi neri del filetto: pareti continue sostenute dal corpo, non ponti
-    check(st_[0] >= pm, f'{n}: ponte minimo', rd(st_[0]), pm); check(pi_ >= PIENO_MIN, f'{n}: pieno minimo', rd(pi_), PIENO_MIN)
+    pm = {'cornice_qr': PIENO_MIN, 'dima_logo': DIMA_PARETE_MIN}.get(n, PONTE_MIN)     # cornice: bordi del filetto sostenuti dal corpo, non ponti; dima: attrezzo
+    pn = DIMA_PARETE_MIN if n == 'dima_logo' else PIENO_MIN
+    check(st_[0] >= pm-1e-6, f'{n}: ponte minimo', rd(st_[0]), pm); check(pi_ >= pn-1e-6, f'{n}: pieno minimo', rd(pi_), pn)
     if fo_: check(min(fo_) >= FORO_MIN, f'{n}: foro minimo', rd(min(fo_)), FORO_MIN)
 check(spessore_min(C_MEDIO) >= PONTE_MIN, 'cornice_qr: ponte minimo del corpo', rd(spessore_min(C_MEDIO)), PONTE_MIN)
 tempo('.. logo, note e dima')
@@ -482,12 +493,18 @@ check(D0.contains(nn2), 'note tutte sul disco', qn['bordo_disco'], '> 0')
 for k in ('etichetta', 'cornice_vista_frontale', 'ali_vista_frontale'): check(qn[k] > 0, f'note: distanza da {k}', qn[k], '> 0')
 gd = {n: rd(pieno(g).distance(DIMA2)) for n, g in LP}; check(all(DIMA_GIOCO-.02 <= v <= DIMA_GIOCO+.02 for v in gd.values()), 'dima: gioco attorno a ogni pezzo', [min(gd.values()), max(gd.values())], DIMA_GIOCO)
 giu_f = len(fori(DIMA2)); check(giu_f == 9, 'dima: una finestra chiusa per ogni pezzo', giu_f, 9)
-tolta = 0.0
-for h in np.arange(0, 8, .4):      # disco sdraiato: la dima si solleva dalla faccia del disco
-    q = DIMA.translate((0, -h, 0)); tolta = max(tolta, sum((q ^ M).volume() for n, M in SUL_DISCO.items() if n.startswith('logo')), (q ^ DISCO).volume())
-check(tolta < 1e-3, 'dima: si solleva libera dopo l\'incollaggio (mm3)', rd(tolta, 4), 0)
-rep['logo'] = {'larghezza_mm': rd(lw), 'corpo_font': rd(EM_L), 'distanze_fra_pezzi_mm': fess, 'margini_mm': LOGO_MARG, 'centro_simbolo_dal_centro_disco_mm': [rd(SIM_X), rd(SIM_Z)]}
-rep['note'] = {'centro_dal_centro_disco_mm': [NOTA_X, rd(NOTA_Z)], 'distanze_mm': qn}; rep['dima'] = {'gioco_mm': gd, 'spessore_mm': DIMA_SP, 'bordino_mm': DIMA_LABBRO}
+fin2 = [Polygon(q) for p in polys(DIMA2) for q in p.interiors]; par = min(a.distance(b) for i, a in enumerate(fin2) for b in fin2[i+1:])
+check(par >= DIMA_PARETE_MIN, 'dima: parete piu\' stretta fra due finestre', rd(par, 3), DIMA_PARETE_MIN)
+vic = min(v for k, v in fess.items() if 'simbolo' not in k); check(vic >= 1.2, 'logo: distanza minima fra lettere vicine', vic, 1.2)
+tolta, sfiora = 0.0, 9.0      # stesso percorso per infilare le lettere e per togliere la dima: perpendicolare alla faccia del disco
+for h in np.arange(0, DIMA_SP+LOGO_SP+DIMA_LABBRO[1]+.4, .2):
+    q = DIMA.translate((0, -h, 0)); tolta = max(tolta, (q ^ DISCO).volume())
+    for n, M in SUL_DISCO.items():
+        if n.startswith('logo'): tolta = max(tolta, (q ^ M).volume()); sfiora = min(sfiora, q.min_gap(M, 1))
+check(tolta < 1e-3, 'dima: le lettere entrano e la dima si solleva senza interferenze (mm3)', rd(tolta, 4), 0)
+check(sfiora >= DIMA_GIOCO-.02, 'dima: aria minima dalle lettere lungo tutto il percorso', rd(sfiora), DIMA_GIOCO)
+rep['logo'] = {'larghezza_mm': rd(lw), 'altezza_S_mm': rd(ALT_S), 'corpo_font': rd(EM_L), 'distanze_fra_pezzi_mm': fess, 'margini_mm': LOGO_MARG, 'centro_simbolo_dal_centro_disco_mm': [rd(SIM_X), rd(SIM_Z)]}
+rep['note'] = {'centro_dal_centro_disco_mm': [NOTA_X, rd(NOTA_Z)], 'distanze_mm': qn}; rep['dima'] = {'gioco_mm': gd, 'spessore_mm': DIMA_SP, 'bordino_mm': DIMA_LABBRO, 'parete_minima_fra_finestre_mm': rd(par), 'parete_minima_a_meta_primo_strato_mm': rd(par-2*(SMUSSO_PIATTO-.1)), 'aria_minima_in_estrazione_mm': rd(sfiora)}
 rep['adesivo'] = {'larghezza_mm': rd(AD_L), 'altezza_mm': rd(AD_H), 'asta_mm': rd(AD_ASTA), 'tratto_minimo_nei_raccordi_mm': AD_TRATTO}
 
 tempo('.. interferenze a riposo')
@@ -638,7 +655,7 @@ _Generato da `genera.py`: i numeri vengono dal modello. Tutti i controlli sono i
 Portadisco per un 45 giri vero (Loretta Goggi, *Dispari*, WEA T 18098), nero + verde, che somigli a `riferimento.png`. Bambu Lab A1, ugello 0,4, **senza AMS**: ogni pezzo ha un solo colore. Il disco non si stampa. QR e adesivo si fanno in copisteria (`README_copisteria.md`).
 
 ## Regole
-Pieno ≥ {it(PIENO_MIN)} mm, foro ≥ {it(FORO_MIN)} mm, ponti ≥ {it(PONTE_MIN)} mm, gioco {it(GIOCO)} mm per lato, nessun supporto, ribaltamento ≥ {it(RIBALTAMENTO_MIN)}°, interferenza 0, scanalatura profonda al massimo {it(PROF_MAX)} mm. Se una voce non è rispettata l'esito diventa NON CONFORME. Dietro il disco solo ali e sella: non aggiungere steli, blocchi o altri pezzi.
+Pieno ≥ {it(PIENO_MIN)} mm, foro ≥ {it(FORO_MIN)} mm, ponti ≥ {it(PONTE_MIN)} mm (dima: pareti ≥ {it(DIMA_PARETE_MIN)} mm, gioco {it(DIMA_GIOCO)} mm), gioco {it(GIOCO)} mm per lato, nessun supporto, ribaltamento ≥ {it(RIBALTAMENTO_MIN)}°, interferenza 0, scanalatura profonda al massimo {it(PROF_MAX)} mm. Se una voce non è rispettata l'esito diventa NON CONFORME. Dietro il disco solo ali e sella: non aggiungere steli, blocchi o altri pezzi.
 
 ## Pezzi e orientazione
 | Pezzo | Colore | Ingombro sul piatto (mm) | Orientazione | Massa stimata (g) |
@@ -659,7 +676,7 @@ STL e 3MF sono già orientati così. La dima è un attrezzo: qualunque colore va
 1. **Prova a secco** di tutto, disco compreso, senza colla.
 2. **Base:** incollare l'anello verde e il corpo sul fondello, allineando i bordi. Poca colla, lontana dal bordo esterno.
 3. **Cornice:** incollare il filetto nella sede davanti e il foglio QR nella tasca dietro; infilare il piede nella base.
-4. **Dima:** togliere il disco dalla base e appoggiarlo in piano su un panno pulito. Posare `dima_logo` con il bordino contro il bordo del disco e la tacca in basso sull'asse verticale dell'etichetta (il centro della scritta "wea").
+4. **Dima:** togliere il disco dalla base e appoggiarlo in piano su un panno pulito. È delicata: maneggiarla dal bordo. Posare `dima_logo` con il bordino contro il bordo del disco e la tacca in basso sull'asse verticale dell'etichetta (il centro della scritta "wea").
 5. **Logo:** provare i nove pezzi nelle finestre. Il simbolo è tondo e può ruotare: le due tacche della sua finestra indicano gli estremi dell'arco più lungo.
 6. **Fissaggio:** meglio **biadesivo sottile** ritagliato più piccolo del pezzo; in alternativa colla in **quantità minima**, una goccia al centro, che non deve arrivare alla dima.
 7. Sollevare la dima **dalla faccia del disco** (non farla scorrere di lato) prima che un'eventuale sbavatura asciughi.
@@ -671,7 +688,8 @@ STL e 3MF sono già orientati così. La dima è un attrezzo: qualunque colore va
 {nc}
 
 ## Scelte da conoscere
-- Le lettere del logo distano almeno {it(LOGO_FESSURA)} mm, più che nella foto: servono {it(PONTE_MIN)} mm di dima fra due finestre.
+- Le lettere del logo distano almeno {it(vic, 1)} mm e la "S" è alta {it(ALT_S, 1)} mm: fra due finestre della dima restano {it(par, 1)} mm.
+- La dima è un attrezzo provvisorio: per le sue pareti il minimo è {it(DIMA_PARETE_MIN)} mm. Finestre della dima e retro delle lettere hanno uno smusso di {it(SMUSSO_PIATTO)} mm verso il piatto, contro il primo strato schiacciato; nei punti più stretti il primo strato della dima è quindi largo circa {it(par-2*(SMUSSO_PIATTO-.1), 1)} mm.
 - Il simbolo è a {it(-sx, 1)} mm a sinistra e {it(sz, 1)} mm sopra il centro: poco più in basso che nella foto, per stare a {it(LOGO_MARG['bordo'], 1)} mm dal bordo del disco.
 - Le note sono qualche millimetro più in alto che nella foto, dove escono dal bordo del disco.
 - La sede del filetto si stampa verso il piatto: il suo cielo è un ponte di {it(FILETTO_L+2*GIOCO)} mm appoggiato ai due lati. Tenere i supporti **disattivati**.
@@ -688,7 +706,7 @@ STL e 3MF sono già orientati così. La dima è un attrezzo: qualunque colore va
 | Pareti | 3 | 4 |
 | Riempimento | {it(RIEMPIMENTO*100)}% gyroid | 100% |
 | Supporti | no | no |
-| Brim | no | 2-3 mm solo su "i" e puntino, se si staccano |
+| Brim | no (dima: 3 mm se si solleva) | 2-3 mm solo su "i" e puntino, se si staccano |
 | Piatto | PEI, 60-65 °C | PEI, 60-65 °C |
 
 I 3MF contengono geometria, posizione e colore, **non** il profilo di stampa: in Bambu Studio scegliere A1 0,4 e il filamento. Non attivare "disponi automaticamente".

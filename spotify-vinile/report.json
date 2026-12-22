@@ -73,14 +73,16 @@
   "LOGO_SIMBOLO_D": 28.0,
   "LOGO_ANGOLO": -6.0,
   "LOGO_LUCE_SIMBOLO": 5.0,
-  "LOGO_FESSURA": 2.15,
+  "LOGO_FESSURA": 1.21,
   "LOGO_BORDO_MIN": 2.0,
   "LOGO_SCALA_X": 0.92,
   "LOGO_GRASSETTO": 0.15,
   "FONT_LOGO": "font/Poppins-Bold.ttf",
   "DIMA_SP": 1.2,
-  "DIMA_GIOCO": 0.3,
+  "DIMA_GIOCO": 0.2,
   "DIMA_MARGINE": 4.0,
+  "DIMA_PARETE_MIN": 0.8,
+  "SMUSSO_PIATTO": 0.3,
   "DIMA_LABBRO": [
    1.8,
    1.6
@@ -178,21 +180,21 @@
    "colore": "nero",
    "orientazione": "faccia esterna sul piatto, bordino verso l'alto",
    "ingombro_mm": [
-    47.03,
-    110.51,
+    48.04,
+    110.31,
     2.8
    ],
-   "volume_cm3": 3.87,
+   "volume_cm3": 3.81,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 4.8,
+   "massa_stimata_g": 4.7,
    "regole": {
-    "ponte_min_mm": 1.55,
+    "ponte_min_mm": 0.8,
     "dove": "piastra",
-    "pieno_min_mm": 1.55,
-    "foro_min_mm": 3.8
+    "pieno_min_mm": 0.8,
+    "foro_min_mm": 3.91
    }
   },
   "anello_verde": {
@@ -304,29 +306,8 @@
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    9.68,
-    13.6,
-    3.0
-   ],
-   "volume_cm3": 0.25,
-   "watertight": true,
-   "manifold": true,
-   "corpi": 1,
-   "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.3,
-   "regole": {
-    "ponte_min_mm": 2.8,
-    "dove": "unico",
-    "pieno_min_mm": 2.65,
-    "foro_min_mm": null
-   }
-  },
-  "logo_p": {
-   "colore": "verde",
-   "orientazione": "di piatto",
-   "ingombro_mm": [
-    11.33,
-    15.71,
+    10.68,
+    15.0,
     3.0
    ],
    "volume_cm3": 0.3,
@@ -336,42 +317,63 @@
    "area_sbalzo_oltre_45_mm2": 0.0,
    "massa_stimata_g": 0.4,
    "regole": {
-    "ponte_min_mm": 2.45,
+    "ponte_min_mm": 3.05,
+    "dove": "unico",
+    "pieno_min_mm": 2.7,
+    "foro_min_mm": null
+   }
+  },
+  "logo_p": {
+   "colore": "verde",
+   "orientazione": "di piatto",
+   "ingombro_mm": [
+    12.49,
+    17.33,
+    3.0
+   ],
+   "volume_cm3": 0.36,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.5,
+   "regole": {
+    "ponte_min_mm": 2.65,
     "dove": "unico",
     "pieno_min_mm": 3.05,
-    "foro_min_mm": 3.86
+    "foro_min_mm": 4.3
    }
   },
   "logo_o": {
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    10.18,
-    10.9,
+    11.22,
+    12.01,
     3.0
    ],
-   "volume_cm3": 0.22,
+   "volume_cm3": 0.27,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
    "massa_stimata_g": 0.3,
    "regole": {
-    "ponte_min_mm": 3.0,
+    "ponte_min_mm": 3.05,
     "dove": "unico",
     "pieno_min_mm": 3.05,
-    "foro_min_mm": 3.64
+    "foro_min_mm": 4.05
    }
   },
   "logo_t": {
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    6.47,
-    13.52,
+    7.12,
+    14.91,
     3.0
    ],
-   "volume_cm3": 0.16,
+   "volume_cm3": 0.2,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
@@ -380,7 +382,7 @@
    "regole": {
     "ponte_min_mm": 3.05,
     "dove": "unico",
-    "pieno_min_mm": 2.9,
+    "pieno_min_mm": 3.05,
     "foro_min_mm": null
    }
   },
@@ -388,16 +390,16 @@
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    4.23,
-    10.82,
+    4.65,
+    11.93,
     3.0
    ],
-   "volume_cm3": 0.1,
+   "volume_cm3": 0.12,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.1,
+   "massa_stimata_g": 0.2,
    "regole": {
     "ponte_min_mm": 3.05,
     "dove": "unico",
@@ -409,11 +411,11 @@
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    3.74,
-    3.7,
+    4.11,
+    4.08,
     3.0
    ],
-   "volume_cm3": 0.03,
+   "volume_cm3": 0.04,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
@@ -430,16 +432,16 @@
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    6.42,
-    14.61,
+    7.06,
+    16.12,
     3.0
    ],
-   "volume_cm3": 0.17,
+   "volume_cm3": 0.2,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.2,
+   "massa_stimata_g": 0.3,
    "regole": {
     "ponte_min_mm": 3.05,
     "dove": "unico",
@@ -451,18 +453,18 @@
    "colore": "verde",
    "orientazione": "di piatto",
    "ingombro_mm": [
-    10.85,
-    15.88,
+    11.97,
+    17.52,
     3.0
    ],
-   "volume_cm3": 0.24,
+   "volume_cm3": 0.28,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.3,
+   "massa_stimata_g": 0.4,
    "regole": {
-    "ponte_min_mm": 2.95,
+    "ponte_min_mm": 3.05,
     "dove": "unico",
     "pieno_min_mm": 2.15,
     "foro_min_mm": null
@@ -471,25 +473,27 @@
  },
  "logo": {
   "larghezza_mm": 101.91,
-  "corpo_font": 18.47,
+  "altezza_S_mm": 14.97,
+  "corpo_font": 20.41,
   "distanze_fra_pezzi_mm": {
-   "simbolo-S": 5.02,
-   "S-p": 2.15,
-   "p-o": 2.15,
-   "o-t": 2.19,
-   "t-i": 2.15,
-   "t-puntino": 3.74,
-   "i-puntino": 2.15,
-   "i-f": 2.15,
-   "puntino-f": 3.61,
-   "f-y": 2.22
+   "simbolo-S": 5.04,
+   "S-p": 1.21,
+   "p-o": 1.21,
+   "o-t": 1.25,
+   "t-i": 1.21,
+   "t-puntino": 2.47,
+   "t-f": 5.95,
+   "i-puntino": 1.21,
+   "i-f": 1.21,
+   "puntino-f": 2.45,
+   "f-y": 1.28
   },
   "margini_mm": {
    "bordo": 2.15,
-   "etichetta": 6.81
+   "etichetta": 5.58
   },
   "centro_simbolo_dal_centro_disco_mm": [
-   -33.95,
+   -33.96,
    62.75
   ]
  },
@@ -507,21 +511,24 @@
  },
  "dima": {
   "gioco_mm": {
-   "simbolo": 0.3,
-   "S": 0.3,
-   "p": 0.3,
-   "o": 0.3,
-   "t": 0.3,
-   "i": 0.3,
-   "puntino": 0.3,
-   "f": 0.3,
-   "y": 0.3
+   "simbolo": 0.2,
+   "S": 0.2,
+   "p": 0.2,
+   "o": 0.2,
+   "t": 0.2,
+   "i": 0.2,
+   "puntino": 0.2,
+   "f": 0.2,
+   "y": 0.2
   },
   "spessore_mm": 1.2,
   "bordino_mm": [
    1.8,
    1.6
-  ]
+  ],
+  "parete_minima_fra_finestre_mm": 0.81,
+  "parete_minima_a_meta_primo_strato_mm": 0.41,
+  "aria_minima_in_estrazione_mm": 0.19
  },
  "adesivo": {
   "larghezza_mm": 50.0,
@@ -583,26 +590,26 @@
  },
  "stabilita": {
   "nominale": {
-   "massa_totale_g": 139.8,
+   "massa_totale_g": 140.3,
    "baricentro_mm": [
     -0.2,
     0.8,
-    49.9
+    50.3
    ],
-   "minimo_gradi": 37.8,
-   "avanti": 38.9,
-   "indietro": 37.8
+   "minimo_gradi": 37.6,
+   "avanti": 38.7,
+   "indietro": 37.6
   },
   "sfavorevole": {
-   "massa_totale_g": 119.4,
+   "massa_totale_g": 119.9,
    "baricentro_mm": [
-    -0.3,
+    -0.2,
     1.3,
-    68.3
+    68.8
    ],
-   "minimo_gradi": 29.2,
-   "avanti": 30.8,
-   "indietro": 29.2
+   "minimo_gradi": 29.1,
+   "avanti": 30.7,
+   "indietro": 29.1
   },
   "ipotesi": "PLA 1.24 g/cm3, base al 15%, disco 42.0 g; sfavorevole: base -40%, disco 55 g. Masse stimate, non pesate"
  },
@@ -615,7 +622,7 @@
     "dima_logo"
    ],
    "distanza_minima_mm": 8.0,
-   "massa_stimata_g": 93.5
+   "massa_stimata_g": 93.4
   },
   "verde": {
    "pezzi": [
@@ -634,7 +641,7 @@
     "nota_dx"
    ],
    "distanza_minima_mm": 8.0,
-   "massa_stimata_g": 9.1
+   "massa_stimata_g": 9.6
   }
  },
  "controlli": [
@@ -700,7 +707,7 @@
   },
   {
    "controllo": "dima_logo: sta sul piatto",
-   "valore": 110.51,
+   "valore": 110.31,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -808,7 +815,7 @@
   },
   {
    "controllo": "logo_S: sta sul piatto",
-   "valore": 13.6,
+   "valore": 15.0,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -826,7 +833,7 @@
   },
   {
    "controllo": "logo_p: sta sul piatto",
-   "valore": 15.71,
+   "valore": 17.33,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -844,7 +851,7 @@
   },
   {
    "controllo": "logo_o: sta sul piatto",
-   "valore": 10.9,
+   "valore": 12.01,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -862,7 +869,7 @@
   },
   {
    "controllo": "logo_t: sta sul piatto",
-   "valore": 13.52,
+   "valore": 14.91,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -880,7 +887,7 @@
   },
   {
    "controllo": "logo_i: sta sul piatto",
-   "valore": 10.82,
+   "valore": 11.93,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -898,7 +905,7 @@
   },
   {
    "controllo": "logo_puntino: sta sul piatto",
-   "valore": 3.74,
+   "valore": 4.11,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -916,7 +923,7 @@
   },
   {
    "controllo": "logo_f: sta sul piatto",
-   "valore": 14.61,
+   "valore": 16.12,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -934,7 +941,7 @@
   },
   {
    "controllo": "logo_y: sta sul piatto",
-   "valore": 15.88,
+   "valore": 17.52,
    "richiesto": 256.0,
    "conforme": true
   },
@@ -1006,19 +1013,19 @@
   },
   {
    "controllo": "dima_logo: ponte minimo",
-   "valore": 1.55,
-   "richiesto": 1.5,
+   "valore": 0.8,
+   "richiesto": 0.8,
    "conforme": true
   },
   {
    "controllo": "dima_logo: pieno minimo",
-   "valore": 1.55,
-   "richiesto": 1.2,
+   "valore": 0.8,
+   "richiesto": 0.8,
    "conforme": true
   },
   {
    "controllo": "dima_logo: foro minimo",
-   "valore": 3.8,
+   "valore": 3.91,
    "richiesto": 1.0,
    "conforme": true
   },
@@ -1060,19 +1067,19 @@
   },
   {
    "controllo": "logo_S: ponte minimo",
-   "valore": 2.8,
+   "valore": 3.05,
    "richiesto": 1.5,
    "conforme": true
   },
   {
    "controllo": "logo_S: pieno minimo",
-   "valore": 2.65,
+   "valore": 2.7,
    "richiesto": 1.2,
    "conforme": true
   },
   {
    "controllo": "logo_p: ponte minimo",
-   "valore": 2.45,
+   "valore": 2.65,
    "richiesto": 1.5,
    "conforme": true
   },
@@ -1084,13 +1091,13 @@
   },
   {
    "controllo": "logo_p: foro minimo",
-   "valore": 3.86,
+   "valore": 4.3,
    "richiesto": 1.0,
    "conforme": true
   },
   {
    "controllo": "logo_o: ponte minimo",
-   "valore": 3.0,
+   "valore": 3.05,
    "richiesto": 1.5,
    "conforme": true
   },
@@ -1102,7 +1109,7 @@
   },
   {
    "controllo": "logo_o: foro minimo",
-   "valore": 3.64,
+   "valore": 4.05,
    "richiesto": 1.0,
    "conforme": true
   },
@@ -1114,7 +1121,7 @@
   },
   {
    "controllo": "logo_t: pieno minimo",
-   "valore": 2.9,
+   "valore": 3.05,
    "richiesto": 1.2,
    "conforme": true
   },
@@ -1156,7 +1163,7 @@
   },
   {
    "controllo": "logo_y: ponte minimo",
-   "valore": 2.95,
+   "valore": 3.05,
    "richiesto": 1.5,
    "conforme": true
   },
@@ -1192,7 +1199,7 @@
   },
   {
    "controllo": "logo: distanza dall'etichetta",
-   "valore": 6.81,
+   "valore": 5.58,
    "richiesto": "> 0",
    "conforme": true
   },
@@ -1289,10 +1296,10 @@
   {
    "controllo": "dima: gioco attorno a ogni pezzo",
    "valore": [
-    0.3,
-    0.3
+    0.2,
+    0.2
    ],
-   "richiesto": 0.3,
+   "richiesto": 0.2,
    "conforme": true
   },
   {
@@ -1302,9 +1309,27 @@
    "conforme": true
   },
   {
-   "controllo": "dima: si solleva libera dopo l'incollaggio (mm3)",
+   "controllo": "dima: parete piu' stretta fra due finestre",
+   "valore": 0.81,
+   "richiesto": 0.8,
+   "conforme": true
+  },
+  {
+   "controllo": "logo: distanza minima fra lettere vicine",
+   "valore": 1.21,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "dima: le lettere entrano e la dima si solleva senza interferenze (mm3)",
    "valore": 0.0,
    "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "dima: aria minima dalle lettere lungo tutto il percorso",
+   "valore": 0.19,
+   "richiesto": 0.2,
    "conforme": true
   },
   {
@@ -1504,13 +1529,13 @@
   },
   {
    "controllo": "ribaltamento nominale (gradi)",
-   "valore": 37.8,
+   "valore": 37.6,
    "richiesto": 15.0,
    "conforme": true
   },
   {
    "controllo": "ribaltamento sfavorevole (gradi)",
-   "valore": 29.2,
+   "valore": 29.1,
    "richiesto": 15.0,
    "conforme": true
   },
