@@ -1,18 +1,17 @@
 {
  "esito": "OK",
- "errori": [],
+ "non_conformi": [],
+ "misure_disco": "DA MISURARE (usati valori standard)",
  "correzioni_automatiche": [
-  "targhetta: fessure sotto 0,4 mm chiuse (1.06 mm2)",
-  "targhetta: foro da 0.70 mm (< 1.0) chiuso",
-  "targhetta: foro da 0.70 mm (< 1.0) chiuso",
-  "targhetta: punte vive arrotondate a raggio 0.6 mm (2.07 mm2 in tutto)",
-  "logo: fessure sotto 0,4 mm chiuse (2.15 mm2)",
-  "logo: foro da 0.62 mm (< 1.0) chiuso",
-  "logo: punte vive arrotondate a raggio 0.6 mm (1.68 mm2 in tutto)",
-  "nota: punte vive arrotondate a raggio 0.6 mm (0.17 mm2 in tutto)"
+  "play: fessure sotto 0,2 mm chiuse (0.09 mm2)",
+  "play: punte vive arrotondate a raggio 0.6 mm (0.92 mm2 in tutto)",
+  "our: punte vive arrotondate a raggio 0.6 mm (0.40 mm2 in tutto)",
+  "song: fessure sotto 0,2 mm chiuse (0.10 mm2)",
+  "song: punte vive arrotondate a raggio 0.6 mm (0.79 mm2 in tutto)",
+  "nota: punte vive arrotondate a raggio 0.6 mm (0.20 mm2 in tutto)"
  ],
  "parametri": {
-  "T0": 1797930279.259499,
+  "DISCO_MISURATO": false,
   "DIAMETRO_DISCO_MM": 175.0,
   "SPESSORE_DISCO_MM": 2.0,
   "DIAM_ETICHETTA_MM": 90.0,
@@ -22,69 +21,102 @@
   "GIOCO": 0.2,
   "BASE_X": 156.0,
   "BASE_Y": 76.0,
-  "BASE_Z": 14.0,
+  "BASE_Z": 20.0,
+  "BASE_RASTREMA": 2.5,
   "SMUSSO_SOTTO": 0.5,
   "SMUSSO_SOPRA": 0.6,
   "LARGH_SCANALATURA": 2.6,
-  "PROF_SCANALATURA": 22.0,
-  "SMUSSO_INGRESSO": 1.0,
+  "GIOCO_RADIALE": 0.5,
+  "RAGGIO_INGRESSO": 1.0,
+  "PROF_MAX": 8.0,
   "Y_DISCO": 4.0,
   "GIOCO_CORNICE_ETICH": 0.6,
-  "SUP_X_INTERNO": 33.0,
-  "SUP_X_ESTERNO_BASSO": 64.0,
-  "SUP_PUNTA": [
-   79.0,
-   95.0
-  ],
-  "SUP_CURVA": [
+  "ALA_INTERNA": [
    [
-    33.0,
-    17.0
+    18.0,
+    -1.0
    ],
    [
     45.0,
-    42.0
+    12.0
+   ],
+   [
+    69.5,
+    55.0
    ]
   ],
-  "SUP_PARETE_RETRO": 4.0,
-  "SUP_PARETE_FRONTE_ALTO": 3.3,
-  "SUP_Y_FRONTE_BASSO": -16.0,
+  "ALA_PUNTA_EST": [
+   75.0,
+   55.0
+  ],
+  "ALA_PIEDE_EST": 64.0,
+  "ALA_PARETE_RETRO": 3.5,
+  "ALA_PARETE_FRONTE": 3.0,
+  "ALA_Y_FRONTE": -14.0,
+  "SELLA_X": 23.0,
+  "SELLA_PROF": 7.5,
   "CORNICE_SP": 3.0,
-  "CORNICE_BORDO": 4.0,
+  "CORNICE_PARETE": 2.0,
   "CORNICE_TASCA": 0.6,
   "CORNICE_BATTUTA": 2.0,
+  "CORNICE_RAGGIO": 3.0,
   "CORNICE_Y": -20.0,
   "PIEDE_QR": [
    30.0,
-   8.0
+   10.0
   ],
   "STELO_L": 10.0,
   "STELO_SP": 6.0,
-  "STELO_SOPRA_DISCO": 30.0,
-  "STELO_DIST_DISCO": 5.0,
-  "TORRETTA_Z": 30.0,
-  "TORRETTA_PARETE": 2.4,
-  "STELO_PIEDE_L": 24.0,
+  "ARIA_RETRO": 6.0,
+  "ARIA_FRONTE": 4.8,
+  "GANCIO_SP": 3.5,
+  "GANCIO_PONTE": 3.2,
+  "ARIA_SOPRA": 1.6,
+  "COLLARE_Z": 70.0,
+  "COLLARE_PARETE": 2.4,
+  "FINTO_Z": 46.0,
   "FONDO_FESSURA": 3.8,
+  "ARIA_MIN": 1.0,
+  "INCLINAZIONE_MAX": 1.0,
+  "TONDO_D": 44.0,
+  "TONDO_SP": 2.0,
+  "TONDO_LINGUETTA": 16.0,
+  "TONDO_ARIA_MIN": 2.0,
   "LOGO_SP": 3.0,
-  "LOGO_LARGH": 110.0,
-  "LOGO_SIMBOLO_D": 31.0,
-  "LOGO_BARRETTA": [
-   2.6,
-   3.0,
-   3.4
-  ],
-  "LOGO_SOPRA_DISCO": 1.5,
+  "LOGO_LARGH": 100.0,
+  "LOGO_SIMBOLO_D": 28.0,
+  "LOGO_ANGOLO": -6.0,
+  "LOGO_LUCE_SIMBOLO": 4.0,
+  "LOGO_FESSURA": 0.8,
+  "FESSURA_MIN": 0.6,
+  "LOGO_PONTE_SP": 1.2,
+  "LOGO_PONTE_H": 3.0,
+  "LOGO_PONTE_SIMB": 4.5,
   "FONT_LOGO": "font/Poppins-Bold.ttf",
-  "TARGA_SP": 2.0,
-  "TARGA_TASCA": 1.0,
-  "TARGA_TESTO": "Play our song",
-  "TARGA_LARGH_MAX": 78.0,
-  "TARGA_ALT_MAX": 9.15,
-  "SOTTOLINEATURA": 1.5,
-  "TARGA_GRASSETTO": 0.2,
-  "FONT_TARGA": "font/Poppins-SemiBoldItalic.ttf",
+  "PAROLE": [
+   "Play",
+   "our",
+   "song"
+  ],
+  "TESTO_CORPO": 12.8,
+  "TESTO_INGROSSA": 0.3,
+  "TESTO_SCALA_X": 0.86,
+  "TESTO_RACCORDO": 0.7,
+  "TESTO_S": [
+   1.08,
+   0.2
+  ],
+  "TESTO_SPAZIO": 2.6,
+  "CUORE_ALT": 7.5,
+  "TESTO_SP": 2.0,
+  "SEDE_PROF": 1.0,
+  "FONT_TESTO": "font/Poppins-MediumItalic.ttf",
   "NOTA_SP": 2.0,
+  "NOTA_SCALA": 0.88,
+  "NOTA_POS": [
+   55.6,
+   31.5
+  ],
   "PIENO_MIN": 1.2,
   "FORO_MIN": 1.0,
   "PONTE_MIN": 1.5,
@@ -104,293 +136,390 @@
    44,
    44,
    47
-  ],
-  "Z_CORNICE_TOP": 72.4,
-  "ZC": 118.0,
-  "Z_DISCO_TOP": 205.5,
-  "Y_STELO_F": 10.0,
-  "Y_STELO_R": 16.0,
-  "EM_T": 8.600000000000001,
-  "Z_TARGA": 1.8,
-  "Y_SR": 9.3,
-  "Y_SF_ALTO": -0.5999999999999996,
-  "ANG_FACCIA": 0.1878810990998322,
-  "Z_STELO0": 4.0,
-  "Z_STELO1": 235.5,
-  "EM_L": 24.827880859375,
-  "BORDO_ARCHI": 3.6506117090209234,
-  "Z_LOGO": 222.5,
-  "NOTA_POS": [
-   49.5,
-   31.0
-  ],
-  "H": 126.49574233276421,
-  "W": 72.2054166871885
+  ]
  },
  "quote": {
-  "centro_disco_z": 118.0,
-  "cima_disco_z": 205.5,
-  "cima_totale_z": 238.0,
-  "cornice_lato_esterno": 58.4,
-  "cornice_finestra": 46.0,
+  "centro_disco_z": 120.0,
+  "cima_totale_z": 207.7,
+  "cornice_lato": 54.4,
+  "finestra": 46.0,
   "tasca_foglio": 50.4,
   "margine_bianco_visibile": 5.0,
-  "targhetta_mm": [
-   72.2,
-   9.1
-  ],
-  "corpo_font_logo": 24.83,
-  "corpo_font_targhetta": 8.6,
-  "inclinazione_faccia_note_gradi": 10.8
+  "stelo_x": -32.9
  },
  "pezzi": {
   "base": {
    "colore": "nero",
    "orientazione": "fondo sul piatto",
    "ingombro_mm": [
-    156.0,
-    76.0,
-    94.11
+    155.88,
+    75.88,
+    75.0
    ],
-   "volume_cm3": 209.78,
+   "volume_cm3": 254.52,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 7216,
-   "area_sbalzo_oltre_45_mm2": 0.02,
-   "massa_stimata_g": 80.2
+   "area_sbalzo_oltre_45_mm2": 0.01,
+   "area_cielo_sedi_testo_mm2": 66.4,
+   "massa_stimata_g": 89.4
   },
   "stelo": {
    "colore": "nero",
-   "orientazione": "sdraiato, faccia posteriore sul piatto (strati lungo l'asta)",
+   "orientazione": "sul fianco (profilo a gancio sul piatto, strati lungo l'asta)",
    "ingombro_mm": [
-    24.0,
-    231.5,
-    6.0
+    203.93,
+    22.3,
+    10.0
    ],
-   "volume_cm3": 14.6,
+   "volume_cm3": 13.74,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 44,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 10.2
+   "massa_stimata_g": 17.0,
+   "regole": {
+    "ponte_min_mm": 3.05,
+    "dove": "unico",
+    "pieno_min_mm": 3.0,
+    "foro_min_mm": null
+   }
   },
-  "cornice_qr": {
-   "colore": "verde",
-   "orientazione": "faccia frontale sul piatto (tasca del foglio verso l'alto)",
+  "tondo": {
+   "colore": "nero",
+   "orientazione": "di piatto",
    "ingombro_mm": [
-    58.4,
-    66.4,
-    3.0
+    59.9,
+    44.0,
+    2.0
    ],
-   "volume_cm3": 4.31,
+   "volume_cm3": 3.57,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 444,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 5.3
+   "massa_stimata_g": 4.4,
+   "regole": {
+    "ponte_min_mm": 3.05,
+    "dove": "unico",
+    "pieno_min_mm": 3.0,
+    "foro_min_mm": null
+   }
   },
   "logo_spotify": {
    "colore": "verde",
    "orientazione": "retro sul piatto, faccia a vista in alto",
    "ingombro_mm": [
-    109.68,
-    30.99,
+    99.76,
+    30.49,
     3.0
    ],
-   "volume_cm3": 4.5,
+   "volume_cm3": 3.25,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 4388,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 5.6,
+   "massa_stimata_g": 4.0,
    "regole": {
-    "pieno_min_mm": 2.35,
-    "foro_min_mm": 1.87,
-    "numero_fori": 7,
-    "corpo_unico": true,
-    "resta_unito_erodendo_ponte_mm": 1.95,
-    "archi_distanza_bordo_mm": 3.65
+    "ponte_min_mm": 1.8,
+    "dove": "retro",
+    "pieno_min_mm": 1.5,
+    "foro_min_mm": 1.69
    }
   },
-  "targhetta": {
+  "cornice_qr": {
    "colore": "verde",
-   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "orientazione": "faccia frontale sul piatto (tasca del foglio verso l'alto)",
    "ingombro_mm": [
-    72.21,
-    9.1,
-    2.0
+    54.4,
+    64.4,
+    3.0
    ],
-   "volume_cm3": 0.62,
+   "volume_cm3": 3.15,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 3148,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.8,
+   "massa_stimata_g": 3.9,
    "regole": {
-    "pieno_min_mm": 1.4,
-    "foro_min_mm": 1.39,
-    "numero_fori": 6,
-    "corpo_unico": true,
-    "resta_unito_erodendo_ponte_mm": 1.35
+    "ponte_min_mm": 1.55,
+    "dove": "retro",
+    "pieno_min_mm": 1.9,
+    "foro_min_mm": 45.99
    }
   },
   "nota_sx": {
    "colore": "verde",
-   "orientazione": "retro sul piatto",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
    "ingombro_mm": [
-    15.25,
-    19.18,
+    13.42,
+    16.87,
     2.0
    ],
-   "volume_cm3": 0.23,
+   "volume_cm3": 0.18,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 444,
    "area_sbalzo_oltre_45_mm2": 0.0,
-   "massa_stimata_g": 0.3,
+   "massa_stimata_g": 0.2,
    "regole": {
-    "pieno_min_mm": 1.8,
-    "foro_min_mm": null,
-    "numero_fori": 0,
-    "corpo_unico": true,
-    "resta_unito_erodendo_ponte_mm": 1.75
+    "ponte_min_mm": 1.55,
+    "dove": "unico",
+    "pieno_min_mm": 1.6,
+    "foro_min_mm": null
    }
   },
   "nota_dx": {
    "colore": "verde",
-   "orientazione": "retro sul piatto",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
    "ingombro_mm": [
-    15.25,
-    19.18,
+    13.42,
+    16.87,
     2.0
    ],
-   "volume_cm3": 0.23,
+   "volume_cm3": 0.18,
    "watertight": true,
    "manifold": true,
    "corpi": 1,
-   "triangoli": 444,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.2,
+   "regole": {
+    "ponte_min_mm": 1.55,
+    "dove": "unico",
+    "pieno_min_mm": 1.6,
+    "foro_min_mm": null
+   }
+  },
+  "play": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    21.95,
+    13.38,
+    2.0
+   ],
+   "volume_cm3": 0.24,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
    "area_sbalzo_oltre_45_mm2": 0.0,
    "massa_stimata_g": 0.3,
    "regole": {
+    "ponte_min_mm": 1.65,
+    "dove": "unico",
+    "pieno_min_mm": 1.7,
+    "foro_min_mm": 2.17
+   }
+  },
+  "our": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    17.0,
+    7.88,
+    2.0
+   ],
+   "volume_cm3": 0.16,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.2,
+   "regole": {
+    "ponte_min_mm": 1.6,
+    "dove": "unico",
     "pieno_min_mm": 1.8,
-    "foro_min_mm": null,
-    "numero_fori": 0,
-    "corpo_unico": true,
-    "resta_unito_erodendo_ponte_mm": 1.75
+    "foro_min_mm": 2.95
+   }
+  },
+  "song": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    25.19,
+    11.72,
+    2.0
+   ],
+   "volume_cm3": 0.29,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.4,
+   "regole": {
+    "ponte_min_mm": 1.6,
+    "dove": "unico",
+    "pieno_min_mm": 1.65,
+    "foro_min_mm": 2.95
+   }
+  },
+  "cuore": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    8.3,
+    6.6,
+    2.0
+   ],
+   "volume_cm3": 0.08,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.1,
+   "regole": {
+    "ponte_min_mm": 3.05,
+    "dove": "unico",
+    "pieno_min_mm": 3.05,
+    "foro_min_mm": null
    }
   }
  },
+ "logo": {
+  "larghezza_mm": 99.77,
+  "corpo_font": 19.91,
+  "fessure_mm": {
+   "simbolo-S": 4.04,
+   "S-p": 0.8,
+   "p-o": 0.8,
+   "o-t": 0.9,
+   "t-i": 0.8,
+   "i-puntino": 1.15,
+   "puntino-f": 2.09,
+   "f-y": 0.95,
+   "f-i": 0.8
+  },
+  "fessura_minima_mm": 0.8,
+  "ponti_per_giunzione": {
+   "simbolo-S": 1,
+   "S-p": 2,
+   "p-o": 2,
+   "o-t": 2,
+   "t-i": 2,
+   "i-f": 2,
+   "f-y": 2,
+   "i-puntino": 1
+  },
+  "margini_mm": {
+   "bordo": 1.55,
+   "etichetta": 7.31
+  },
+  "stelo_visibile_fra_simbolo_e_bordo_disco_mm": 3.08,
+  "ponticello_sopra_bordo_disco_mm": 6.65,
+  "area_incollaggio_mm2": 162.1
+ },
+ "scritta": {
+  "larghezza_totale_mm": 80.24,
+  "apertura_occhielli_s_mm": 1.1,
+  "nero_fra_sedi_mm": 2.29,
+  "centratura_mm": -0.0
+ },
  "interferenze_mm3": {
-  "coppie_controllate": 36,
+  "coppie_controllate": 78,
   "massima": 0.0,
   "non_nulle": {}
  },
+ "smontaggio": {
+  "passo_1_stelo_logo_tondo": "libero",
+  "aria_minima_dal_disco_durante_il_passo_1_mm": 2.0,
+  "corsa_per_liberare_la_sede_mm": 66.2,
+  "passo_2_disco": "libero",
+  "disco_bloccato_se_lo_stelo_e_montato": true
+ },
  "montaggio": {
-  "giochi_mm": {
-   "disco-base (minimo)": 0.194,
-   "scanalatura per faccia": 0.3,
-   "stelo-fessura per lato": 0.2,
-   "piede QR-fessura per lato": 0.2,
-   "targhetta-tasca per lato": 0.2,
-   "foglio QR-tasca per lato": 0.2,
-   "disco-stelo": 5.0,
-   "disco-logo": 2.711,
-   "disco-cornice QR": 20.0,
-   "cornice QR-supporti (X)": 3.8
+  "giochi_misurati_mm": {
+   "stelo +a": 0.2,
+   "stelo -a": 0.2,
+   "stelo +b": 0.2,
+   "stelo -b": 0.2,
+   "cornice_qr +a": 0.2,
+   "cornice_qr -a": 0.2,
+   "cornice_qr +b": 0.2,
+   "cornice_qr -b": 0.2,
+   "play +a": 0.2,
+   "play -a": 0.19,
+   "play +b": 0.19,
+   "play -b": 0.19,
+   "our +a": 0.2,
+   "our -a": 0.2,
+   "our +b": 0.19,
+   "our -b": 0.19,
+   "song +a": 0.2,
+   "song -a": 0.19,
+   "song +b": 0.19,
+   "song -b": 0.2,
+   "cuore +a": 0.2,
+   "cuore -a": 0.19,
+   "cuore +b": 0.2,
+   "cuore -b": 0.2
   },
-  "discesa_disco_in_appoggio_mm": 0.23,
-  "inclinazione_max_disco_gradi": {
-   "avanti": 0.28,
-   "indietro": 0.28
+  "gioco_radiale_fondo_mm": 0.5,
+  "scanalatura_mm": 2.6,
+  "profondita_radiale_mm": 7.5,
+  "altezza_ali_mm": 55.0,
+  "altezza_abbracciata_mm": 41.5,
+  "inclinazione_disco_gradi": 0.83,
+  "spostamento_cima_disco_mm": 2.23,
+  "inclinazione_stelo_gradi": 0.35,
+  "spostamento_cima_stelo_mm": 1.02,
+  "aria_a_riposo_mm": {
+   "stelo": 1.52,
+   "tondo": 4.0,
+   "logo_spotify": 8.3
   },
-  "spostamento_bordo_superiore_mm": {
-   "avanti": 0.8,
-   "indietro": 0.8
+  "aria_caso_peggiore_mm": {
+   "stelo": 1.46,
+   "tondo": 2.08,
+   "logo_spotify": 5.23
   },
-  "disco_inclinato_tocca_altri_pezzi": false,
-  "disco_sfilabile_verticalmente": true,
-  "profondita_scanalatura_radiale_mm": 22.3,
-  "distanza_supporti_etichetta_mm": 20.2,
-  "cornice_copre_etichetta_mm": 0,
-  "area_incollaggio_logo_stelo_mm2": 102.2,
-  "corsa_misurata_mm": {
-   "stelo +x": 0.2,
-   "stelo -x": 0.2,
-   "stelo +y": 0.2,
-   "stelo -y": 0.2,
-   "cornice_qr +x": 0.2,
-   "cornice_qr -x": 0.2,
-   "cornice_qr +y": 0.2,
-   "cornice_qr -y": 0.2,
-   "targhetta +x": 0.2,
-   "targhetta -x": 0.2,
-   "targhetta +z": 0.21,
-   "targhetta -z": 0.2
-  }
+  "aria_disco_cornice_mm": 19.69,
+  "bordo_visibile_cornice_mm": 4.2
  },
  "pareti_minime_mm": {
-  "supporto fronte in cima (netto smusso)": 2.3,
-  "supporto retro (netto smusso)": 3.0,
-  "torretta stelo": 2.4,
+  "ala davanti in cima (netto labbro)": 2.0,
+  "ala dietro (netto labbro)": 2.5,
+  "collare": 2.4,
   "fondo sotto stelo": 3.8,
-  "fondo sotto piede QR": 5.8,
-  "fronte cornice davanti al foglio": 2.4,
-  "cornice attorno alla tasca": 4.0,
-  "bordo sopra tasca targhetta": 1.29,
-  "bordo sotto tasca targhetta": 1.6
+  "fondo sotto piede QR": 9.8,
+  "cornice attorno al foglio": 2.0,
+  "cornice nello spigolo": 1.59,
+  "cornice davanti al foglio": 2.4,
+  "gancio": 3.5
  },
  "stabilita": {
   "nominale": {
-   "massa_totale_g": 144.7,
+   "massa_totale_g": 162.1,
    "baricentro_mm": [
-    -0.3,
-    1.5,
-    62.2
-   ],
-   "angolo_ribaltamento_gradi": {
-    "destra": 51.3,
-    "indietro": 30.1,
-    "sinistra": 51.1,
-    "avanti": 32.1
-   },
-   "minimo_gradi": 30.1
-  },
-  "caso_peggiore (base -40%, disco 55 g)": {
-   "massa_totale_g": 125.6,
-   "baricentro_mm": [
-    -0.3,
+    -3.7,
     2.1,
-    79.4
+    60.5
    ],
-   "angolo_ribaltamento_gradi": {
-    "destra": 44.4,
-    "indietro": 24.0,
-    "sinistra": 44.2,
-    "avanti": 26.5
-   },
-   "minimo_gradi": 24.0
+   "minimo_gradi": 30.3,
+   "avanti": 33.2,
+   "indietro": 30.3
   },
-  "soglia_gradi": 15.0,
-  "ipotesi": "PLA 1.24 g/cm3, riempimento 15%, disco 42.0 g: masse stimate, non pesate"
+  "sfavorevole": {
+   "massa_totale_g": 139.3,
+   "baricentro_mm": [
+    -4.3,
+    2.6,
+    77.6
+   ],
+   "minimo_gradi": 24.2,
+   "avanti": 27.3,
+   "indietro": 24.2
+  },
+  "ipotesi": "PLA 1.24 g/cm3, base al 15%, disco 42.0 g; sfavorevole: base -40%, disco 55 g. Masse stimate, non pesate"
  },
  "piatti": {
   "nero": {
    "pezzi": [
     "base",
-    "stelo"
+    "stelo",
+    "tondo"
    ],
    "distanza_minima_mm": 10.0,
-   "ingombro_mm": [
-    231.5,
-    110.0
-   ],
-   "massa_stimata_g": 90.4
+   "massa_stimata_g": 110.8
   },
   "verde": {
    "pezzi": [
@@ -398,14 +527,774 @@
     "cornice_qr",
     "nota_sx",
     "nota_dx",
-    "targhetta"
+    "play",
+    "our",
+    "song",
+    "cuore"
    ],
    "distanza_minima_mm": 10.0,
-   "ingombro_mm": [
-    109.7,
-    126.5
-   ],
-   "massa_stimata_g": 12.3
+   "massa_stimata_g": 9.3
   }
- }
+ },
+ "controlli": [
+  {
+   "controllo": "base: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "base: sta sul piatto",
+   "valore": 155.88,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "base: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.01,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: sta sul piatto",
+   "valore": 203.93,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "tondo: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "tondo: sta sul piatto",
+   "valore": 59.9,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "tondo: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: sta sul piatto",
+   "valore": 99.76,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: sta sul piatto",
+   "valore": 64.4,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "nota_sx: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_sx: sta sul piatto",
+   "valore": 16.87,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_sx: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "nota_dx: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_dx: sta sul piatto",
+   "valore": 16.87,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_dx: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "play: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "play: sta sul piatto",
+   "valore": 21.95,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "play: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "our: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "our: sta sul piatto",
+   "valore": 17.0,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "our: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "song: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "song: sta sul piatto",
+   "valore": 25.19,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "song: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "cuore: mesh chiusa, manifold, un corpo",
+   "valore": 1,
+   "richiesto": 1,
+   "conforme": true
+  },
+  {
+   "controllo": "cuore: sta sul piatto",
+   "valore": 8.3,
+   "richiesto": 256.0,
+   "conforme": true
+  },
+  {
+   "controllo": "cuore: sbalzi oltre 45 gradi (mm2)",
+   "valore": 0.0,
+   "richiesto": "< 0.5",
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: ponte minimo",
+   "valore": 1.8,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: pieno minimo",
+   "valore": 1.5,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "logo_spotify: foro minimo",
+   "valore": 1.69,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: ponte minimo",
+   "valore": 1.55,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: pieno minimo",
+   "valore": 1.9,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice_qr: foro minimo",
+   "valore": 45.99,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_sx: ponte minimo",
+   "valore": 1.55,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_sx: pieno minimo",
+   "valore": 1.6,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_dx: ponte minimo",
+   "valore": 1.55,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "nota_dx: pieno minimo",
+   "valore": 1.6,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "play: ponte minimo",
+   "valore": 1.65,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "play: pieno minimo",
+   "valore": 1.7,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "play: foro minimo",
+   "valore": 2.17,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "our: ponte minimo",
+   "valore": 1.6,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "our: pieno minimo",
+   "valore": 1.8,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "our: foro minimo",
+   "valore": 2.95,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "song: ponte minimo",
+   "valore": 1.6,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "song: pieno minimo",
+   "valore": 1.65,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "song: foro minimo",
+   "valore": 2.95,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "cuore: ponte minimo",
+   "valore": 3.05,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "cuore: pieno minimo",
+   "valore": 3.05,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "tondo: ponte minimo",
+   "valore": 3.05,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "tondo: pieno minimo",
+   "valore": 3.0,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: ponte minimo",
+   "valore": 3.05,
+   "richiesto": 1.5,
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: pieno minimo",
+   "valore": 3.0,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "logo: fessura minima fra lettere",
+   "valore": 0.8,
+   "richiesto": 0.6,
+   "conforme": true
+  },
+  {
+   "controllo": "logo: spessore ponti",
+   "valore": 1.2,
+   "richiesto": "1.0-1.2",
+   "conforme": true
+  },
+  {
+   "controllo": "logo dentro il disco e fuori dall'etichetta",
+   "valore": {
+    "bordo": 1.55,
+    "etichetta": 7.31
+   },
+   "richiesto": "> 0",
+   "conforme": true
+  },
+  {
+   "controllo": "logo: larghezza",
+   "valore": 99.77,
+   "richiesto": "circa 100",
+   "conforme": true
+  },
+  {
+   "controllo": "stelo: non sporge sotto il logo",
+   "valore": 0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "base: nero fra due sedi",
+   "valore": 2.29,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "base: nero sopra/sotto le sedi",
+   "valore": 2.5,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "sedi senza isole nere",
+   "valore": 0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "base: lame nere fra le lettere",
+   "valore": 1.45,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "testo sul tratto piano (scostamento)",
+   "valore": 0.001,
+   "richiesto": "< 0.1",
+   "conforme": true
+  },
+  {
+   "controllo": "occhielli della s aperti",
+   "valore": 1.1,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "interferenza massima (mm3)",
+   "valore": 0.0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco stelo +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco stelo -a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco stelo +b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco stelo -b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cornice_qr +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cornice_qr -a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cornice_qr +b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cornice_qr -b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco play +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco play -a",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco play +b",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco play -b",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco our +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco our -a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco our +b",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco our -b",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco song +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco song -a",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco song +b",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco song -b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cuore +a",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cuore -a",
+   "valore": 0.19,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cuore +b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "gioco cuore -b",
+   "valore": 0.2,
+   "richiesto": 0.2,
+   "conforme": true
+  },
+  {
+   "controllo": "inclinazione disco confermata sulla mesh",
+   "valore": [
+    0.0,
+    2.893
+   ],
+   "richiesto": "libero al limite, contatto oltre",
+   "conforme": true
+  },
+  {
+   "controllo": "inclinazione stelo confermata sulla mesh",
+   "valore": [
+    0.0,
+    4.089
+   ],
+   "richiesto": "libero al limite, contatto oltre",
+   "conforme": true
+  },
+  {
+   "controllo": "inclinazione massima disco (gradi)",
+   "valore": 0.83,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "aria residua disco-stelo, caso peggiore",
+   "valore": 1.46,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "aria residua disco-logo_spotify, caso peggiore",
+   "valore": 5.23,
+   "richiesto": 1.0,
+   "conforme": true
+  },
+  {
+   "controllo": "aria disco-tondo, caso peggiore",
+   "valore": 2.08,
+   "richiesto": 2.0,
+   "conforme": true
+  },
+  {
+   "controllo": "altezza ali sopra la base",
+   "valore": 55.0,
+   "richiesto": "45-55",
+   "conforme": true
+  },
+  {
+   "controllo": "profondita radiale scanalatura",
+   "valore": 7.5,
+   "richiesto": 8.0,
+   "conforme": true
+  },
+  {
+   "controllo": "note dentro la faccia dell'ala con 0,5 mm di margine (mm2 fuori)",
+   "valore": 0.0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "cornice QR non copre l'etichetta",
+   "valore": 0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "bordo visibile cornice",
+   "valore": 4.2,
+   "richiesto": 4.2,
+   "conforme": true
+  },
+  {
+   "controllo": "tondo copre tutto il foro (mm2 scoperti)",
+   "valore": 0.0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "smontaggio 1: stelo+logo+tondo salgono liberi (mm3)",
+   "valore": 0.0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "smontaggio 2: poi il disco sale libero (mm3)",
+   "valore": 0.0,
+   "richiesto": 0,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: ala davanti in cima (netto labbro)",
+   "valore": 2.0,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: ala dietro (netto labbro)",
+   "valore": 2.5,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: collare",
+   "valore": 2.4,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: fondo sotto stelo",
+   "valore": 3.8,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: fondo sotto piede QR",
+   "valore": 9.8,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: cornice attorno al foglio",
+   "valore": 2.0,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: cornice nello spigolo",
+   "valore": 1.59,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: cornice davanti al foglio",
+   "valore": 2.4,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "parete: gancio",
+   "valore": 3.5,
+   "richiesto": 1.2,
+   "conforme": true
+  },
+  {
+   "controllo": "ribaltamento nominale (gradi)",
+   "valore": 30.3,
+   "richiesto": 15.0,
+   "conforme": true
+  },
+  {
+   "controllo": "ribaltamento sfavorevole (gradi)",
+   "valore": 24.2,
+   "richiesto": 15.0,
+   "conforme": true
+  },
+  {
+   "controllo": "nero: distanza fra i pezzi",
+   "valore": 10.0,
+   "richiesto": 10.0,
+   "conforme": true
+  },
+  {
+   "controllo": "nero: dentro il piatto",
+   "valore": true,
+   "richiesto": true,
+   "conforme": true
+  },
+  {
+   "controllo": "nero_A1.3mf riletto",
+   "valore": 3,
+   "richiesto": 3,
+   "conforme": true
+  },
+  {
+   "controllo": "verde: distanza fra i pezzi",
+   "valore": 10.0,
+   "richiesto": 10.0,
+   "conforme": true
+  },
+  {
+   "controllo": "verde: dentro il piatto",
+   "valore": true,
+   "richiesto": true,
+   "conforme": true
+  },
+  {
+   "controllo": "verde_A1.3mf riletto",
+   "valore": 8,
+   "richiesto": 8,
+   "conforme": true
+  }
+ ]
 }

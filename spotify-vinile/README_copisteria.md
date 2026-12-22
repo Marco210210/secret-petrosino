@@ -20,5 +20,5 @@ Spessore massimo, colla compresa: **0,5 mm** (la tasca è profonda 0,6 mm).
 4. **Provarlo con il telefono prima di stampare** e di nuovo sul foglietto, prima di incollarlo.
 
 ## Come va nella cornice
-Tasca sul retro: 50,4 × 50,4 mm. La finestra davanti è 46 × 46 mm: copre 2 mm di foglio per lato e lascia visibili 5 mm di bianco attorno al codice.
+Cornice di 54,4 mm di lato, tasca sul retro 50,4 × 50,4 mm. La finestra davanti è 46 × 46 mm: copre 2 mm di foglio per lato e lascia visibili 5 mm di bianco attorno al codice.
 Il foglietto si inserisce da dietro, con il lato stampato verso la finestra: la colla va messa solo sulla fascia di 2 mm che appoggia sulla cornice. In alternativa, fermare i bordi da dietro con nastro sottile.
