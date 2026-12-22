@@ -1,64 +1,73 @@
 # Portadisco 45 giri + QR Spotify: contesto
 
-_Generato da `genera.py`: i numeri vengono dal modello. Tutti i controlli, voce per voce, sono in `report.json`._
+_Generato da `genera.py`: i numeri vengono dal modello. Tutti i controlli sono in `report.json`._
 
-**Esito controlli: OK** (125 voci conformi su 125)
+**Esito controlli: OK** (150 voci conformi su 150)
 
-## Misure del disco: **DA MISURARE**: usati i valori standard
+## Misure del disco: **DA MISURARE** (usati i valori standard)
 - Diametro 175 mm, spessore massimo al bordo 2 mm.
-- Misurare con un calibro, scrivere i valori in testa a `genera.py`, mettere `DISCO_MISURATO = True` e rilanciare. La scanalatura si adegua (spessore + 0,6 mm).
+- Misurare con un calibro, scrivere i valori in testa a `genera.py`, mettere `DISCO_MISURATO = True` e rilanciare: si adeguano scanalatura (spessore + 0,6 mm), posizione del logo e dima.
 
 ## Obiettivo
-Portadisco stampato in 3D per un 45 giri vero (Loretta Goggi, *Dispari*, WEA T 18098), nero + verde, ispirato a `riferimento.png`. Bambu Lab A1, ugello 0,4, **senza AMS**: ogni pezzo ha un solo colore. Il disco non si stampa. Il QR è stampato in copisteria (`README_copisteria.md`).
+Portadisco per un 45 giri vero (Loretta Goggi, *Dispari*, WEA T 18098), nero + verde, che somigli a `riferimento.png`. Bambu Lab A1, ugello 0,4, **senza AMS**: ogni pezzo ha un solo colore. Il disco non si stampa. QR e adesivo si fanno in copisteria (`README_copisteria.md`).
 
 ## Regole
-Pieno ≥ 1,2 mm, foro ≥ 1 mm, ponti ≥ 1,5 mm (bloccante su tutti i verdi), fessure del logo ≥ 0,6 mm, gioco 0,2 mm per lato, nessun supporto, ribaltamento ≥ 15°, interferenza 0. Se una voce non è rispettata l'esito diventa NON CONFORME.
+Pieno ≥ 1,2 mm, foro ≥ 1 mm, ponti ≥ 1,5 mm, gioco 0,2 mm per lato, nessun supporto, ribaltamento ≥ 15°, interferenza 0, scanalatura profonda al massimo 8 mm. Se una voce non è rispettata l'esito diventa NON CONFORME. Dietro il disco solo ali e sella: non aggiungere steli, blocchi o altri pezzi.
 
 ## Pezzi e orientazione
 | Pezzo | Colore | Ingombro sul piatto (mm) | Orientazione | Massa stimata (g) |
 |---|---|---|---|---|
-| `base` | nero | 155,9 × 75,9 × 75 | fondo sul piatto | 89,4 |
-| `stelo` | nero | 203,9 × 22,3 × 10 | sul fianco (profilo a gancio sul piatto, strati lungo l'asta) | 17 |
-| `tondo` | nero | 59,9 × 44 × 2 | di piatto | 4,4 |
-| `logo_spotify` | verde | 99,8 × 30,5 × 3 | retro sul piatto, faccia a vista in alto | 4 |
-| `cornice_qr` | verde | 54,4 × 64,4 × 3 | faccia frontale sul piatto (tasca del foglio verso l'alto) | 3,9 |
-| `nota_sx` | verde | 13,4 × 16,9 × 2 | retro sul piatto, faccia a vista in alto | 0,2 |
-| `nota_dx` | verde | 13,4 × 16,9 × 2 | retro sul piatto, faccia a vista in alto | 0,2 |
-| `play` | verde | 21,9 × 13,4 × 2 | retro sul piatto, faccia a vista in alto | 0,3 |
-| `our` | verde | 17 × 7,9 × 2 | retro sul piatto, faccia a vista in alto | 0,2 |
-| `song` | verde | 25,2 × 11,7 × 2 | retro sul piatto, faccia a vista in alto | 0,4 |
-| `cuore` | verde | 8,3 × 6,6 × 2 | retro sul piatto, faccia a vista in alto | 0,1 |
+| `base` | nero | 146,5 × 78,5 × 60 | fondo sul piatto | 56,7 |
+| `fondello` | nero | 147,8 × 79,8 × 5 | faccia inferiore sul piatto | 26,9 |
+| `cornice_qr` | nero | 55 × 65 × 4 | faccia frontale sul piatto (tasca del foglio verso l'alto) | 5,1 |
+| `dima_logo` | nero | 47 × 110,5 × 2,8 | faccia esterna sul piatto, bordino verso l'alto | 4,8 |
+| `anello_verde` | verde | 147,1 × 79,1 × 2 | di piatto | 4,3 |
+| `filetto_qr` | verde | 52,1 × 52,1 × 1,4 | di piatto | 0,5 |
+| `nota_sx` | verde | 15,2 × 19,2 × 2 | di piatto | 0,3 |
+| `nota_dx` | verde | 15,2 × 19,2 × 2 | di piatto | 0,3 |
+| `logo_simbolo` | verde | 28 × 28 × 3 | di piatto | 1,9 |
+| `logo_S` | verde | 9,7 × 13,6 × 3 | di piatto | 0,3 |
+| `logo_p` | verde | 11,3 × 15,7 × 3 | di piatto | 0,4 |
+| `logo_o` | verde | 10,2 × 10,9 × 3 | di piatto | 0,3 |
+| `logo_t` | verde | 6,5 × 13,5 × 3 | di piatto | 0,2 |
+| `logo_i` | verde | 4,2 × 10,8 × 3 | di piatto | 0,1 |
+| `logo_puntino` | verde | 3,7 × 3,7 × 3 | di piatto | 0 |
+| `logo_f` | verde | 6,4 × 14,6 × 3 | di piatto | 0,2 |
+| `logo_y` | verde | 10,8 × 15,9 × 3 | di piatto | 0,3 |
 
-STL e 3MF sono già orientati così.
+STL e 3MF sono già orientati così. La dima è un attrezzo: qualunque colore va bene.
 
 ## Come funziona
-- **Disco:** appoggia sul fondo della scanalatura (2,6 mm, profonda al massimo 7,5 mm) fra due ali alte 55 mm e una sella centrale nascosta dietro il QR. Oscilla al massimo di 0,83° per verso.
-- **Stelo a gancio:** non è incollato alla base. Sale dietro il disco, lo scavalca e scende dietro il simbolo Spotify. La sede è lunga 66,2 mm.
-- **Tondo nero:** incollato davanti allo stelo, chiude la vista dal foro. Ha una linguetta perché lo stelo sta a sinistra (x = -32,9 mm), dietro il simbolo.
-- **Aria disco-stelo** con le inclinazioni estreme sommate: 1,46 mm; disco-logo 5,23 mm; disco-tondo 2,08 mm.
-- **Stabilità:** ribaltamento minimo 30,3°, 24,2° nel caso sfavorevole. PLA 1.24 g/cm3, base al 15%, disco 42.0 g; sfavorevole: base -40%, disco 55 g. Masse stimate, non pesate.
+- **Disco:** appoggia in una scanalatura da 2,6 mm, profonda al massimo 5 mm, fra due ali alte 45 mm e una sella bassa nascosta dal QR. Oscilla al massimo di 1,11° per verso. Si sfila verso l'alto con logo e note incollati.
+- **Base:** fondello nero, anello verde da 2 mm e corpo ovale, impilati e incollati. Altezza totale 20 mm.
+- **Cornice QR:** nera, 55 mm di lato, con filetto verde da 1,6 mm incollato in una sede frontale da 1 mm.
+- **Stabilità:** ribaltamento minimo 37,8°, 29,2° nel caso sfavorevole (PLA 1.24 g/cm3, base al 15%, disco 42.0 g; sfavorevole: base -40%, disco 55 g. Masse stimate, non pesate).
 
-## Togliere il disco
-1. Sfilare verso l'alto lo stelo, con logo e tondo, tenendolo dal ponticello o dal simbolo, **mai dalle lettere**. Dopo 66 mm la sede è libera; continuare finché il tondo ha superato il disco.
-2. Sollevare il disco.
+## Montaggio
+**Attenzione: logo e note si incollano sul vinile vero.** La colla può rovinare il disco **in modo permanente**, e la cianoacrilato può lasciare aloni bianchi anche lontano dal punto incollato. Quella facciata non si potrà più ascoltare. Provare prima su un disco senza valore.
 
-Con lo stelo montato il disco è bloccato: non forzarlo.
+1. **Prova a secco** di tutto, disco compreso, senza colla.
+2. **Base:** incollare l'anello verde e il corpo sul fondello, allineando i bordi. Poca colla, lontana dal bordo esterno.
+3. **Cornice:** incollare il filetto nella sede davanti e il foglio QR nella tasca dietro; infilare il piede nella base.
+4. **Dima:** togliere il disco dalla base e appoggiarlo in piano su un panno pulito. Posare `dima_logo` con il bordino contro il bordo del disco e la tacca in basso sull'asse verticale dell'etichetta (il centro della scritta "wea").
+5. **Logo:** provare i nove pezzi nelle finestre. Il simbolo è tondo e può ruotare: le due tacche della sua finestra indicano gli estremi dell'arco più lungo.
+6. **Fissaggio:** meglio **biadesivo sottile** ritagliato più piccolo del pezzo; in alternativa colla in **quantità minima**, una goccia al centro, che non deve arrivare alla dima.
+7. Sollevare la dima **dalla faccia del disco** (non farla scorrere di lato) prima che un'eventuale sbavatura asciughi.
+8. **Note:** centro a 41,5 mm a sinistra e a destra dell'asse e 61,9 mm sotto il centro del disco. Il punto più basso resta a 1,6 mm dal bordo. Non hanno una dima.
+9. Rimettere il disco sulla base solo a colla del tutto asciutta.
+10. Facoltativo: adesivo "Play our song ♥" sul frontale.
 
 ## Non conformità
 - nessuna
 
 ## Scelte da conoscere
-- Lo stelo è dietro il simbolo e non al centro: è il punto in cui il logo arriva più vicino al bordo. Resta scoperto per 3,1 mm fra simbolo e bordo, più il ponticello (6,7 mm sopra il bordo). Al centro sarebbe rimasto scoperto per oltre 20 mm.
-- A destra c'è un blocco basso simmetrico alla sede dello stelo: è solo estetico.
-- Il cielo delle sedi della scritta è una mensola di 1 mm: si stampa senza supporti. Tenerli **disattivati** anche se lo slicer li propone.
-- Il bordo luminoso del riferimento non è riprodotto.
+- Le lettere del logo distano almeno 2,15 mm, più che nella foto: servono 1,5 mm di dima fra due finestre.
+- Il simbolo è a 34 mm a sinistra e 62,8 mm sopra il centro: poco più in basso che nella foto, per stare a 2,1 mm dal bordo del disco.
+- Le note sono qualche millimetro più in alto che nella foto, dove escono dal bordo del disco.
+- La sede del filetto si stampa verso il piatto: il suo cielo è un ponte di 2 mm appoggiato ai due lati. Tenere i supporti **disattivati**.
+- La riga verde non è luminosa.
 
 ## Correzioni automatiche dello script
-- play: fessure sotto 0,2 mm chiuse (0.09 mm²)
-- play: punte vive arrotondate a raggio 0.6 mm (0.92 mm² in tutto)
-- our: punte vive arrotondate a raggio 0.6 mm (0.40 mm² in tutto)
-- song: fessure sotto 0,2 mm chiuse (0.10 mm²)
-- song: punte vive arrotondate a raggio 0.6 mm (0.79 mm² in tutto)
 - nota: punte vive arrotondate a raggio 0.6 mm (0.20 mm² in tutto)
 
 ## Stampa (punto di partenza, da confermare nello slicer)
@@ -66,25 +75,16 @@ Con lo stelo montato il disco è bloccato: non forzarlo.
 |---|---|---|
 | Materiale | PLA nero | PLA verde |
 | Strato | 0,20 mm | 0,16-0,20 mm |
-| Pareti | 3 (stelo: 5) | 4 |
-| Riempimento | 15% gyroid (stelo e tondo: 100%) | 100% |
+| Pareti | 3 | 4 |
+| Riempimento | 15% gyroid | 100% |
 | Supporti | no | no |
-| Brim | no (stelo: 3 mm se si solleva) | no |
+| Brim | no | 2-3 mm solo su "i" e puntino, se si staccano |
 | Piatto | PEI, 60-65 °C | PEI, 60-65 °C |
 
 I 3MF contengono geometria, posizione e colore, **non** il profilo di stampa: in Bambu Studio scegliere A1 0,4 e il filamento. Non attivare "disponi automaticamente".
 
-## Montaggio
-1. Provare tutto **a secco**, disco compreso. Lo stelo deve scorrere senza forzare: se è duro, carteggiarlo.
-2. Incollare il foglio QR nella cornice, poi la cornice nella fessura anteriore.
-3. Incollare "Play", "our", "song", il cuore e le due note.
-4. Con lo stelo nella sede e il disco montato, segnare a matita dove vanno tondo (centrato sul foro) e logo (simbolo centrato sulla gamba anteriore, bordo alto 1,6 mm dentro il bordo del disco).
-5. **Togliere il disco**, poi incollare tondo e logo allo stelo. Non incollare lo stelo alla base.
-6. Rimettere il disco solo a colla asciutta: i vapori di cianoacrilato possono lasciare un velo bianco.
-
 ## Punti aperti
-- Disco: **DA MISURARE**: usati i valori standard.
-- Il logo è fissato allo stelo solo dal simbolo (162 mm²) e le lettere sono unite da ponti spessi 1,2 mm: è la parte più delicata, non va usata come maniglia.
-- Non provato nello slicer né stampato. Consigliata prima una prova della parola "song", il pezzo più fine.
-- Link del brano da scegliere e QR da creare.
+- Disco: **DA MISURARE** (usati i valori standard).
+- Non provato nello slicer né stampato.
+- Link del brano da scegliere e QR da creare: quello nelle anteprime è un segnaposto illeggibile.
 - Nome e logo Spotify sono marchi registrati: per uso personale o regalo, non per la vendita.
