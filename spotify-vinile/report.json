@@ -1,0 +1,411 @@
+{
+ "esito": "OK",
+ "errori": [],
+ "correzioni_automatiche": [
+  "targhetta: fessure sotto 0,4 mm chiuse (1.06 mm2)",
+  "targhetta: foro da 0.70 mm (< 1.0) chiuso",
+  "targhetta: foro da 0.70 mm (< 1.0) chiuso",
+  "targhetta: punte vive arrotondate a raggio 0.6 mm (2.07 mm2 in tutto)",
+  "logo: fessure sotto 0,4 mm chiuse (2.15 mm2)",
+  "logo: foro da 0.62 mm (< 1.0) chiuso",
+  "logo: punte vive arrotondate a raggio 0.6 mm (1.68 mm2 in tutto)",
+  "nota: punte vive arrotondate a raggio 0.6 mm (0.17 mm2 in tutto)"
+ ],
+ "parametri": {
+  "T0": 1797930279.259499,
+  "DIAMETRO_DISCO_MM": 175.0,
+  "SPESSORE_DISCO_MM": 2.0,
+  "DIAM_ETICHETTA_MM": 90.0,
+  "DIAM_FORO_DISCO_MM": 38.0,
+  "QR_STAMPATO_MM": 50.0,
+  "QR_CODICE_MM": 36.0,
+  "GIOCO": 0.2,
+  "BASE_X": 156.0,
+  "BASE_Y": 76.0,
+  "BASE_Z": 14.0,
+  "SMUSSO_SOTTO": 0.5,
+  "SMUSSO_SOPRA": 0.6,
+  "LARGH_SCANALATURA": 2.6,
+  "PROF_SCANALATURA": 22.0,
+  "SMUSSO_INGRESSO": 1.0,
+  "Y_DISCO": 4.0,
+  "GIOCO_CORNICE_ETICH": 0.6,
+  "SUP_X_INTERNO": 33.0,
+  "SUP_X_ESTERNO_BASSO": 64.0,
+  "SUP_PUNTA": [
+   79.0,
+   95.0
+  ],
+  "SUP_CURVA": [
+   [
+    33.0,
+    17.0
+   ],
+   [
+    45.0,
+    42.0
+   ]
+  ],
+  "SUP_PARETE_RETRO": 4.0,
+  "SUP_PARETE_FRONTE_ALTO": 3.3,
+  "SUP_Y_FRONTE_BASSO": -16.0,
+  "CORNICE_SP": 3.0,
+  "CORNICE_BORDO": 4.0,
+  "CORNICE_TASCA": 0.6,
+  "CORNICE_BATTUTA": 2.0,
+  "CORNICE_Y": -20.0,
+  "PIEDE_QR": [
+   30.0,
+   8.0
+  ],
+  "STELO_L": 10.0,
+  "STELO_SP": 6.0,
+  "STELO_SOPRA_DISCO": 30.0,
+  "STELO_DIST_DISCO": 5.0,
+  "TORRETTA_Z": 30.0,
+  "TORRETTA_PARETE": 2.4,
+  "STELO_PIEDE_L": 24.0,
+  "FONDO_FESSURA": 3.8,
+  "LOGO_SP": 3.0,
+  "LOGO_LARGH": 110.0,
+  "LOGO_SIMBOLO_D": 31.0,
+  "LOGO_BARRETTA": [
+   2.6,
+   3.0,
+   3.4
+  ],
+  "LOGO_SOPRA_DISCO": 1.5,
+  "FONT_LOGO": "font/Poppins-Bold.ttf",
+  "TARGA_SP": 2.0,
+  "TARGA_TASCA": 1.0,
+  "TARGA_TESTO": "Play our song",
+  "TARGA_LARGH_MAX": 78.0,
+  "TARGA_ALT_MAX": 9.15,
+  "SOTTOLINEATURA": 1.5,
+  "TARGA_GRASSETTO": 0.2,
+  "FONT_TARGA": "font/Poppins-SemiBoldItalic.ttf",
+  "NOTA_SP": 2.0,
+  "PIENO_MIN": 1.2,
+  "FORO_MIN": 1.0,
+  "PONTE_MIN": 1.5,
+  "RIBALTAMENTO_MIN": 15.0,
+  "PLA_G_CM3": 1.24,
+  "RIEMPIMENTO": 0.15,
+  "GUSCIO_MM": 1.0,
+  "MASSA_DISCO_G": 42.0,
+  "PIATTO": 256.0,
+  "DIST_PEZZI": 10.0,
+  "VERDE": [
+   30,
+   190,
+   84
+  ],
+  "NERO": [
+   44,
+   44,
+   47
+  ],
+  "Z_CORNICE_TOP": 72.4,
+  "ZC": 118.0,
+  "Z_DISCO_TOP": 205.5,
+  "Y_STELO_F": 10.0,
+  "Y_STELO_R": 16.0,
+  "EM_T": 8.600000000000001,
+  "Z_TARGA": 1.8,
+  "Y_SR": 9.3,
+  "Y_SF_ALTO": -0.5999999999999996,
+  "ANG_FACCIA": 0.1878810990998322,
+  "Z_STELO0": 4.0,
+  "Z_STELO1": 235.5,
+  "EM_L": 24.827880859375,
+  "BORDO_ARCHI": 3.6506117090209234,
+  "Z_LOGO": 222.5,
+  "NOTA_POS": [
+   49.5,
+   31.0
+  ],
+  "H": 126.49574233276421,
+  "W": 72.2054166871885
+ },
+ "quote": {
+  "centro_disco_z": 118.0,
+  "cima_disco_z": 205.5,
+  "cima_totale_z": 238.0,
+  "cornice_lato_esterno": 58.4,
+  "cornice_finestra": 46.0,
+  "tasca_foglio": 50.4,
+  "margine_bianco_visibile": 5.0,
+  "targhetta_mm": [
+   72.2,
+   9.1
+  ],
+  "corpo_font_logo": 24.83,
+  "corpo_font_targhetta": 8.6,
+  "inclinazione_faccia_note_gradi": 10.8
+ },
+ "pezzi": {
+  "base": {
+   "colore": "nero",
+   "orientazione": "fondo sul piatto",
+   "ingombro_mm": [
+    156.0,
+    76.0,
+    94.11
+   ],
+   "volume_cm3": 209.78,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 7216,
+   "area_sbalzo_oltre_45_mm2": 0.02,
+   "massa_stimata_g": 80.2
+  },
+  "stelo": {
+   "colore": "nero",
+   "orientazione": "sdraiato, faccia posteriore sul piatto (strati lungo l'asta)",
+   "ingombro_mm": [
+    24.0,
+    231.5,
+    6.0
+   ],
+   "volume_cm3": 14.6,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 44,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 10.2
+  },
+  "cornice_qr": {
+   "colore": "verde",
+   "orientazione": "faccia frontale sul piatto (tasca del foglio verso l'alto)",
+   "ingombro_mm": [
+    58.4,
+    66.4,
+    3.0
+   ],
+   "volume_cm3": 4.31,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 444,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 5.3
+  },
+  "logo_spotify": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    109.68,
+    30.99,
+    3.0
+   ],
+   "volume_cm3": 4.5,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 4388,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 5.6,
+   "regole": {
+    "pieno_min_mm": 2.35,
+    "foro_min_mm": 1.87,
+    "numero_fori": 7,
+    "corpo_unico": true,
+    "resta_unito_erodendo_ponte_mm": 1.95,
+    "archi_distanza_bordo_mm": 3.65
+   }
+  },
+  "targhetta": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto, faccia a vista in alto",
+   "ingombro_mm": [
+    72.21,
+    9.1,
+    2.0
+   ],
+   "volume_cm3": 0.62,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 3148,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.8,
+   "regole": {
+    "pieno_min_mm": 1.4,
+    "foro_min_mm": 1.39,
+    "numero_fori": 6,
+    "corpo_unico": true,
+    "resta_unito_erodendo_ponte_mm": 1.35
+   }
+  },
+  "nota_sx": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto",
+   "ingombro_mm": [
+    15.25,
+    19.18,
+    2.0
+   ],
+   "volume_cm3": 0.23,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 444,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.3,
+   "regole": {
+    "pieno_min_mm": 1.8,
+    "foro_min_mm": null,
+    "numero_fori": 0,
+    "corpo_unico": true,
+    "resta_unito_erodendo_ponte_mm": 1.75
+   }
+  },
+  "nota_dx": {
+   "colore": "verde",
+   "orientazione": "retro sul piatto",
+   "ingombro_mm": [
+    15.25,
+    19.18,
+    2.0
+   ],
+   "volume_cm3": 0.23,
+   "watertight": true,
+   "manifold": true,
+   "corpi": 1,
+   "triangoli": 444,
+   "area_sbalzo_oltre_45_mm2": 0.0,
+   "massa_stimata_g": 0.3,
+   "regole": {
+    "pieno_min_mm": 1.8,
+    "foro_min_mm": null,
+    "numero_fori": 0,
+    "corpo_unico": true,
+    "resta_unito_erodendo_ponte_mm": 1.75
+   }
+  }
+ },
+ "interferenze_mm3": {
+  "coppie_controllate": 36,
+  "massima": 0.0,
+  "non_nulle": {}
+ },
+ "montaggio": {
+  "giochi_mm": {
+   "disco-base (minimo)": 0.194,
+   "scanalatura per faccia": 0.3,
+   "stelo-fessura per lato": 0.2,
+   "piede QR-fessura per lato": 0.2,
+   "targhetta-tasca per lato": 0.2,
+   "foglio QR-tasca per lato": 0.2,
+   "disco-stelo": 5.0,
+   "disco-logo": 2.711,
+   "disco-cornice QR": 20.0,
+   "cornice QR-supporti (X)": 3.8
+  },
+  "discesa_disco_in_appoggio_mm": 0.23,
+  "inclinazione_max_disco_gradi": {
+   "avanti": 0.28,
+   "indietro": 0.28
+  },
+  "spostamento_bordo_superiore_mm": {
+   "avanti": 0.8,
+   "indietro": 0.8
+  },
+  "disco_inclinato_tocca_altri_pezzi": false,
+  "disco_sfilabile_verticalmente": true,
+  "profondita_scanalatura_radiale_mm": 22.3,
+  "distanza_supporti_etichetta_mm": 20.2,
+  "cornice_copre_etichetta_mm": 0,
+  "area_incollaggio_logo_stelo_mm2": 102.2,
+  "corsa_misurata_mm": {
+   "stelo +x": 0.2,
+   "stelo -x": 0.2,
+   "stelo +y": 0.2,
+   "stelo -y": 0.2,
+   "cornice_qr +x": 0.2,
+   "cornice_qr -x": 0.2,
+   "cornice_qr +y": 0.2,
+   "cornice_qr -y": 0.2,
+   "targhetta +x": 0.2,
+   "targhetta -x": 0.2,
+   "targhetta +z": 0.21,
+   "targhetta -z": 0.2
+  }
+ },
+ "pareti_minime_mm": {
+  "supporto fronte in cima (netto smusso)": 2.3,
+  "supporto retro (netto smusso)": 3.0,
+  "torretta stelo": 2.4,
+  "fondo sotto stelo": 3.8,
+  "fondo sotto piede QR": 5.8,
+  "fronte cornice davanti al foglio": 2.4,
+  "cornice attorno alla tasca": 4.0,
+  "bordo sopra tasca targhetta": 1.29,
+  "bordo sotto tasca targhetta": 1.6
+ },
+ "stabilita": {
+  "nominale": {
+   "massa_totale_g": 144.7,
+   "baricentro_mm": [
+    -0.3,
+    1.5,
+    62.2
+   ],
+   "angolo_ribaltamento_gradi": {
+    "destra": 51.3,
+    "indietro": 30.1,
+    "sinistra": 51.1,
+    "avanti": 32.1
+   },
+   "minimo_gradi": 30.1
+  },
+  "caso_peggiore (base -40%, disco 55 g)": {
+   "massa_totale_g": 125.6,
+   "baricentro_mm": [
+    -0.3,
+    2.1,
+    79.4
+   ],
+   "angolo_ribaltamento_gradi": {
+    "destra": 44.4,
+    "indietro": 24.0,
+    "sinistra": 44.2,
+    "avanti": 26.5
+   },
+   "minimo_gradi": 24.0
+  },
+  "soglia_gradi": 15.0,
+  "ipotesi": "PLA 1.24 g/cm3, riempimento 15%, disco 42.0 g: masse stimate, non pesate"
+ },
+ "piatti": {
+  "nero": {
+   "pezzi": [
+    "base",
+    "stelo"
+   ],
+   "distanza_minima_mm": 10.0,
+   "ingombro_mm": [
+    231.5,
+    110.0
+   ],
+   "massa_stimata_g": 90.4
+  },
+  "verde": {
+   "pezzi": [
+    "logo_spotify",
+    "cornice_qr",
+    "nota_sx",
+    "nota_dx",
+    "targhetta"
+   ],
+   "distanza_minima_mm": 10.0,
+   "ingombro_mm": [
+    109.7,
+    126.5
+   ],
+   "massa_stimata_g": 12.3
+  }
+ }
+}
